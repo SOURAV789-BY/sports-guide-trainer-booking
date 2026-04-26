@@ -1,0 +1,18 @@
+
+> sports-guide-server@0.1.0 dev
+> nodemon src/index.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Connected to MongoDB
+Database already has 10 users, skipping seed.
+Server listening on port 5005
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting child process[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Connected to MongoDB
+Database already has 10 users, skipping seed.
+Server listening on port 5005
